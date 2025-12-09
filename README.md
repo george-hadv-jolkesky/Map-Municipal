@@ -1,0 +1,1 @@
+# Simple html interactive map generator with the most updated municipal coordenates from Brazil.
